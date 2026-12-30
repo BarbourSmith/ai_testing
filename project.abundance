@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2,
-      "y": 0.2,
+      "x": 0.0661,
+      "y": 0.3137,
       "uniqueID": "id-200836",
       "name": "Side Panel",
       "ioValues": [
@@ -58,8 +58,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0187,
+          "y": 0.1136,
           "uniqueID": "id-200840",
           "name": "BottomDiameter",
           "type": "number",
@@ -67,8 +67,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0187,
+          "y": 0.1818,
           "uniqueID": "id-200843",
           "name": "TopDiameter",
           "type": "number",
@@ -76,8 +76,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0187,
+          "y": 0.25,
           "uniqueID": "id-200846",
           "name": "FrontDiameter",
           "type": "number",
@@ -85,8 +85,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4308,
+          "x": 0.0187,
+          "y": 0.3182,
           "uniqueID": "id-200849",
           "name": "FrameWidth",
           "type": "number",
@@ -154,8 +154,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0187,
+                  "y": 0.1136,
                   "uniqueID": "id-200860",
                   "name": "Diameter",
                   "type": "number",
@@ -217,7 +217,7 @@
                   "ap2ID": "id-200858"
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Molecule",
@@ -247,8 +247,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0187,
+                  "y": 0.1136,
                   "uniqueID": "id-200876",
                   "name": "Diameter",
                   "type": "number",
@@ -310,7 +310,7 @@
                   "ap2ID": "id-200874"
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Molecule",
@@ -340,8 +340,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0187,
+                  "y": 0.1136,
                   "uniqueID": "id-200892",
                   "name": "Diameter",
                   "type": "number",
@@ -402,12 +402,12 @@
                   "ap2ID": "id-200890"
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0187,
+              "y": 0.1136,
               "uniqueID": "id-200904",
               "name": "BottomDiameter",
               "type": "number",
@@ -415,8 +415,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0187,
+              "y": 0.1818,
               "uniqueID": "id-200907",
               "name": "TopDiameter",
               "type": "number",
@@ -424,8 +424,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0187,
+              "y": 0.25,
               "uniqueID": "id-200910",
               "name": "FrontDiameter",
               "type": "number",
@@ -506,7 +506,7 @@
               "ap2ID": "id-200854"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Extrude",
@@ -556,8 +556,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0187,
+              "y": 0.1136,
               "uniqueID": "id-200929",
               "name": "Profile",
               "type": "geometry",
@@ -565,8 +565,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0187,
+              "y": 0.1818,
               "uniqueID": "id-200932",
               "name": "FrameWidth",
               "type": "number",
@@ -664,8 +664,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0187,
+                  "y": 0.1136,
                   "uniqueID": "id-200948",
                   "name": "Shape",
                   "type": "geometry",
@@ -673,8 +673,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
+                  "x": 0.0187,
+                  "y": 0.1818,
                   "uniqueID": "id-200949",
                   "name": "Offset",
                   "options": []
@@ -703,9 +703,9 @@
                 "privateRepo": false,
                 "dateModified": "2026-09-03T21:11:22Z"
               },
+              "lastReloadedFromGithubAt": 1791829223887,
               "unitsKey": "Unitless",
-              "fileTypeVersion": 1,
-              "lastReloadedFromGithubAt": 1791829223887
+              "fileTypeVersion": 1.1
             }
           ],
           "allConnectors": [
@@ -730,7 +730,7 @@
               "ap2ID": "id-200927"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Difference",
@@ -817,12 +817,12 @@
           "ap2ID": "id-200838"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
-      "x": 0.3,
-      "y": 0.3,
+      "x": 0.3532,
+      "y": 0.1455,
       "uniqueID": "id-201072",
       "name": "Side Panels",
       "ioValues": [
@@ -847,8 +847,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0187,
+          "y": 0.1136,
           "uniqueID": "id-201076",
           "name": "Panel",
           "type": "geometry",
@@ -1041,7 +1041,7 @@
           "ap2ID": "id-201074"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -1186,7 +1186,7 @@
               "ap2ID": "id-201121"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -1311,7 +1311,7 @@
               "ap2ID": "id-201145"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Intersection",
@@ -1347,7 +1347,7 @@
           "ap2ID": "id-201117"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -1377,8 +1377,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0187,
+          "y": 0.1136,
           "uniqueID": "id-201175",
           "name": "Envelope",
           "type": "geometry",
@@ -1534,12 +1534,12 @@
           "ap2ID": "id-201173"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
-      "x": 0.5,
-      "y": 0.7,
+      "x": 0.3876,
+      "y": 0.7728,
       "uniqueID": "id-201205",
       "name": "Backrest",
       "ioValues": [
@@ -1564,8 +1564,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0187,
+          "y": 0.1136,
           "uniqueID": "id-201209",
           "name": "Envelope",
           "type": "geometry",
@@ -1721,12 +1721,12 @@
           "ap2ID": "id-201207"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
-      "x": 0.5,
-      "y": 0.8,
+      "x": 0.3909,
+      "y": 0.9539,
       "uniqueID": "id-201239",
       "name": "Stretcher",
       "ioValues": [
@@ -1751,8 +1751,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0187,
+          "y": 0.1136,
           "uniqueID": "id-201243",
           "name": "Envelope",
           "type": "geometry",
@@ -1879,7 +1879,7 @@
           "ap2ID": "id-201241"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Assembly",
@@ -1915,8 +1915,8 @@
     },
     {
       "atomType": "ExtractTag",
-      "x": 0.8,
-      "y": 0.3,
+      "x": 0.7474,
+      "y": 0.207,
       "uniqueID": "id-201275",
       "name": "Extract wood",
       "ioValues": [
@@ -1934,8 +1934,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.8,
-      "y": 0.4,
+      "x": 0.8075,
+      "y": 0.2684,
       "uniqueID": "id-201278",
       "name": "Cut Orient",
       "ioValues": [
@@ -1995,8 +1995,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.9,
-      "y": 0.6,
+      "x": 0.9028,
+      "y": 0.2393,
       "uniqueID": "id-201281",
       "name": "Cut Layout",
       "ioValues": [
@@ -2042,8 +2042,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.2865,
-      "y": 0.7829,
+      "x": 0.162,
+      "y": 0.6144,
       "uniqueID": "id-201566",
       "ioValues": [
         {
@@ -2058,8 +2058,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.0957,
-      "y": 0.7629,
+      "x": 0.0602,
+      "y": 0.7793,
       "uniqueID": "id-201570",
       "fileName": "emberbat.png",
       "name": "Import",
@@ -2071,8 +2071,8 @@
     },
     {
       "atomType": "Code",
-      "x": 0.1986,
-      "y": 0.8257,
+      "x": 0.172,
+      "y": 0.8472,
       "uniqueID": "id-201572",
       "ioValues": [
         {
@@ -2086,8 +2086,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.1087,
-      "y": 0.3057,
+      "x": 0.2288,
+      "y": 0.3395,
       "uniqueID": "id-201582",
       "fileName": "AbundanceScan-2026-11-02_085407_copy1.glb",
       "name": "Import",
@@ -2098,8 +2098,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.4115,
-      "y": 0.5,
+      "x": 0.3181,
+      "y": 0.4171,
       "uniqueID": "id-201584",
       "ioValues": [
         {
@@ -2122,8 +2122,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.5671,
-      "y": 0.2571,
+      "x": 0.42,
+      "y": 0.3686,
       "uniqueID": "id-201590",
       "ioValues": [
         {
@@ -2143,6 +2143,39 @@
           "ioValue": 0
         }
       ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.5,
+      "y": 0.9,
+      "uniqueID": "id-201891",
+      "name": "Fabrication",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "FinishedDesign",
+          "x": 0.08,
+          "y": 0.5,
+          "uniqueID": "id-201893",
+          "name": "Finished Design"
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.2798,
+          "y": 0.5368,
+          "uniqueID": "id-201896",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1.1,
+      "isFabrication": true,
+      "chains": []
     }
   ],
   "allConnectors": [
@@ -2233,6 +2266,6 @@
     }
   ],
   "unitsKey": "Inches",
-  "fileTypeVersion": 1,
-  "filetypeVersion": 1
+  "fileTypeVersion": 1.1,
+  "filetypeVersion": 1.1
 }
