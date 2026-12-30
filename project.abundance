@@ -9,7 +9,7 @@
     {
       "atomType": "Output",
       "x": 1,
-      "y": 0.5,
+      "y": 0.6314,
       "uniqueID": "id-197594",
       "ioValues": [
         {
@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.0661,
-      "y": 0.3137,
+      "x": 0.1857,
+      "y": 0.4222,
       "uniqueID": "id-200836",
       "name": "Side Panel",
       "ioValues": [
@@ -821,8 +821,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3532,
-      "y": 0.1455,
+      "x": 0.3214,
+      "y": 0.263,
       "uniqueID": "id-201072",
       "name": "Side Panels",
       "ioValues": [
@@ -1045,8 +1045,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2,
-      "y": 0.5,
+      "x": 0.1857,
+      "y": 0.6222,
       "uniqueID": "id-201115",
       "name": "Groove Envelope",
       "topLevel": false,
@@ -1351,8 +1351,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3803,
-      "y": 0.5853,
+      "x": 0.3214,
+      "y": 0.3926,
       "uniqueID": "id-201171",
       "name": "Seat",
       "ioValues": [
@@ -1538,8 +1538,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.369,
-      "y": 0.7437,
+      "x": 0.3214,
+      "y": 0.5222,
       "uniqueID": "id-201205",
       "name": "Backrest",
       "ioValues": [
@@ -1725,8 +1725,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4008,
-      "y": 0.8957,
+      "x": 0.3214,
+      "y": 0.6519,
       "uniqueID": "id-201239",
       "name": "Stretcher",
       "ioValues": [
@@ -1883,8 +1883,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.7,
-      "y": 0.5,
+      "x": 0.4571,
+      "y": 0.6314,
       "uniqueID": "id-201267",
       "ioValues": [
         {
@@ -1915,8 +1915,8 @@
     },
     {
       "atomType": "ExtractTag",
-      "x": 0.7474,
-      "y": 0.207,
+      "x": 0.5906,
+      "y": 0.3848,
       "uniqueID": "id-201275",
       "name": "Extract wood",
       "ioValues": [
@@ -1934,8 +1934,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.8075,
-      "y": 0.2684,
+      "x": 0.7235,
+      "y": 0.2846,
       "uniqueID": "id-201278",
       "name": "Cut Orient",
       "ioValues": [
@@ -1995,8 +1995,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.9028,
-      "y": 0.2393,
+      "x": 0.8545,
+      "y": 0.2846,
       "uniqueID": "id-201281",
       "name": "Cut Layout",
       "ioValues": [
@@ -2030,8 +2030,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.0586,
-      "y": 0.5429,
+      "x": 0.05,
+      "y": 0.1333,
       "uniqueID": "id-201564",
       "fileName": "ExampleToSlice_copy1.stl",
       "name": "Import",
@@ -2042,8 +2042,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.162,
-      "y": 0.6144,
+      "x": 0.3214,
+      "y": 0.7815,
       "uniqueID": "id-201566",
       "ioValues": [
         {
@@ -2058,8 +2058,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.0602,
-      "y": 0.7793,
+      "x": 0.1857,
+      "y": 0.8463,
       "uniqueID": "id-201570",
       "fileName": "emberbat.png",
       "name": "Import",
@@ -2071,8 +2071,8 @@
     },
     {
       "atomType": "Code",
-      "x": 0.172,
-      "y": 0.8472,
+      "x": 0.3214,
+      "y": 0.9111,
       "uniqueID": "id-201572",
       "ioValues": [
         {
@@ -2086,8 +2086,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.2288,
-      "y": 0.3395,
+      "x": 0.1857,
+      "y": 0.1333,
       "uniqueID": "id-201582",
       "fileName": "AbundanceScan-2026-11-02_085407_copy1.glb",
       "name": "Import",
@@ -2098,8 +2098,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.3181,
-      "y": 0.4171,
+      "x": 0.3214,
+      "y": 0.1333,
       "uniqueID": "id-201584",
       "ioValues": [
         {
@@ -2122,8 +2122,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.42,
-      "y": 0.3686,
+      "x": 0.4571,
+      "y": 0.1333,
       "uniqueID": "id-201590",
       "ioValues": [
         {
