@@ -2173,8 +2173,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.3659,
-          "y": 0.5174,
+          "x": 0.4021,
+          "y": 0.4947,
           "uniqueID": "id-201899",
           "ioValues": [
             {
@@ -2186,6 +2186,19 @@
               "ioValue": 10
             }
           ]
+        },
+        {
+          "atomType": "Color",
+          "x": 0.5021,
+          "y": 0.4947,
+          "uniqueID": "id-201903",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "selectedColor": "Lavender "
         }
       ],
       "allConnectors": [
@@ -2193,6 +2206,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-201896",
           "ap2ID": "id-201899"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-201899",
+          "ap2ID": "id-201903"
         }
       ],
       "fileTypeVersion": 1.1,
