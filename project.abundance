@@ -1351,8 +1351,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4,
-      "y": 0.6,
+      "x": 0.3803,
+      "y": 0.5853,
       "uniqueID": "id-201171",
       "name": "Seat",
       "ioValues": [
@@ -1538,8 +1538,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3876,
-      "y": 0.7728,
+      "x": 0.369,
+      "y": 0.7437,
       "uniqueID": "id-201205",
       "name": "Backrest",
       "ioValues": [
@@ -1725,8 +1725,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3909,
-      "y": 0.9539,
+      "x": 0.4008,
+      "y": 0.8957,
       "uniqueID": "id-201239",
       "name": "Stretcher",
       "ioValues": [
@@ -2161,8 +2161,8 @@
         },
         {
           "atomType": "Circle",
-          "x": 0.2798,
-          "y": 0.5368,
+          "x": 0.2659,
+          "y": 0.5174,
           "uniqueID": "id-201896",
           "ioValues": [
             {
@@ -2170,9 +2170,31 @@
               "ioValue": 10
             }
           ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.3659,
+          "y": 0.5174,
+          "uniqueID": "id-201899",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 10
+            }
+          ]
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-201896",
+          "ap2ID": "id-201899"
+        }
+      ],
       "fileTypeVersion": 1.1,
       "isFabrication": true,
       "chains": []
